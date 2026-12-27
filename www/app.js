@@ -10,8 +10,8 @@
 	};
 
 	var MARKS = {
-		customer: '<rect x="10" y="6" width="44" height="52" rx="9" fill="#fff"/><circle cx="32" cy="36" r="14" fill="#0f766e"/><circle cx="32" cy="36" r="8" fill="#fff" opacity=".9"/><circle cx="20" cy="15" r="2.6" fill="#0f766e"/><circle cx="28" cy="15" r="2.6" fill="#0f766e"/>',
-		driver: '<rect x="6" y="20" width="34" height="24" rx="5" fill="#fff"/><path d="M40 28h9l9 9v7H40z" fill="#fff"/><circle cx="18" cy="47" r="6" fill="#0f766e" stroke="#fff" stroke-width="3"/><circle cx="48" cy="47" r="6" fill="#0f766e" stroke="#fff" stroke-width="3"/>',
+		customer: '<rect x="10" y="6" width="44" height="52" rx="9" fill="#fff"/><circle cx="32" cy="36" r="14" fill="#671c60"/><circle cx="32" cy="36" r="8" fill="#fff" opacity=".9"/><circle cx="20" cy="15" r="2.6" fill="#671c60"/><circle cx="28" cy="15" r="2.6" fill="#671c60"/>',
+		driver: '<rect x="6" y="20" width="34" height="24" rx="5" fill="#fff"/><path d="M40 28h9l9 9v7H40z" fill="#fff"/><circle cx="18" cy="47" r="6" fill="#671c60" stroke="#fff" stroke-width="3"/><circle cx="48" cy="47" r="6" fill="#671c60" stroke="#fff" stroke-width="3"/>',
 	};
 
 	function read() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }

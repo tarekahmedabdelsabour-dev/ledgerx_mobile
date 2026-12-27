@@ -1,10 +1,10 @@
 :root {
-	--ink: #10302e;
-	--muted: #5b7573;
-	--line: #cfe0de;
-	--teal: #0f766e;
-	--teal-deep: #0b4f4a;
-	--paper: #f4faf9;
+	--ink: #2c142a;
+	--muted: #725e70;
+	--line: #ddd2dc;
+	--teal: #671c60;
+	--teal-deep: #52184c;
+	--paper: #f9f5f8;
 	--danger: #b42318;
 }
 * { box-sizing: border-box; }
@@ -25,7 +25,7 @@ h1 { margin: 0 0 14px; font-size: 24px; font-weight: 700; color: #fff; text-alig
 .card {
 	width: 100%; max-width: 420px; background: #fff; border: 1px solid var(--line);
 	border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 12px;
-	box-shadow: 0 6px 24px rgba(11, 79, 74, .12);
+	box-shadow: 0 6px 24px rgba(82, 24, 76, .12);
 }
 .card[hidden], [hidden] { display: none !important; }
 label { font-weight: 600; font-size: 15px; }
@@ -33,13 +33,13 @@ input {
 	width: 100%; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid var(--line);
 	border-radius: 10px; background: #fff; color: var(--ink); text-align: left;
 }
-input:focus { outline: 3px solid rgba(15, 118, 110, .28); border-color: var(--teal); }
+input:focus { outline: 3px solid rgba(103, 28, 96, .28); border-color: var(--teal); }
 button {
 	font: inherit; font-size: 16px; font-weight: 600; padding: 13px 16px; border: 0; border-radius: 10px;
 	background: var(--teal); color: #fff; cursor: pointer;
 }
 button:active { background: var(--teal-deep); }
-button:focus-visible { outline: 3px solid rgba(15, 118, 110, .4); outline-offset: 2px; }
+button:focus-visible { outline: 3px solid rgba(103, 28, 96, .4); outline-offset: 2px; }
 button.link { background: transparent; color: var(--teal); padding: 6px; font-weight: 600; }
 .status { margin: 0; text-align: center; color: var(--ink); overflow-wrap: anywhere; }
 .error { margin: 0; color: var(--danger); font-size: 14px; }

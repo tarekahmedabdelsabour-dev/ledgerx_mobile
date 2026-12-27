@@ -10,9 +10,9 @@ WHITE = (255, 255, 255, 255)
 
 # top colour, bottom colour of the vertical gradient
 PALETTE = {
-	"employee": ((59, 94, 190), (28, 44, 110)),
-	"salesman": ((217, 119, 6), (124, 58, 8)),
-	"fleet": ((71, 85, 105), (30, 41, 59)),
+	"employee": ((127, 42, 128), (58, 18, 55)),     # purple
+	"salesman": ((196, 150, 60), (118, 80, 22)),    # champagne gold, dark enough for white glyphs
+	"fleet": ((82, 24, 76), (36, 11, 34)),          # deep plum
 }
 
 
