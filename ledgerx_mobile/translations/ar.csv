@@ -1,0 +1,58 @@
+"A file name may only have letters, digits, dots, dashes and underscores, and must end with .apk.",اسم الملف يقبل حروفاً إنجليزية وأرقاماً ونقاطاً وشرطات فقط، ولازم ينتهي بـ .apk.
+Android phones only,للموبايلات الأندرويد فقط
+Any customer account,أي حساب عميل
+App,التطبيق
+Apps,التطبيقات
+Copy,نسخ
+Customers who send their clothes and carpets to the laundry: they place and follow orders.,العملاء اللي بيبعتوا هدومهم وسجادهم للمغسلة: بيطلبوا وبيتابعوا طلباتهم.
+Download,تنزيل
+Download Folder,مجلد التنزيل
+Drivers who collect and deliver laundry orders and confirm each handover with its code.,المندوبين اللي بيستلموا ويسلّموا طلبات المغسلة ويأكدوا كل تسليم بالكود.
+Employee,موظف
+Employee Portal,بوابة الموظف
+"Employees: leave balance, requests, advances, attendance and penalties.",الموظفين: رصيد الإجازات والطلبات والسلف والحضور والجزاءات.
+File Name,اسم الملف
+Fleet Driver,سائق النقل
+"Fleet drivers: trips, fuel and vehicle follow-up.",سائقو النقل: الرحلات والوقود ومتابعة المركبات.
+"If Play Protect warns about the app, choose Install anyway: the app is not published on a store.",لو Play Protect حذّرك، اختار تثبيت على أي حال: التطبيق مش منشور على متجر.
+"If the download says Not Found, no build has been published yet. Run Build Android apps in the Actions tab of the ledgerx_mobile repository on GitHub.",لو التنزيل قال Not Found يبقى لسه ما اتنشرش أي بناء. شغّل Build Android apps من تبويب Actions في مستودع ledgerx_mobile على GitHub.
+Install steps,خطوات التثبيت
+Key,المفتاح
+Laundry Customer,عميل المغسلة
+Laundry Driver,مندوب المغسلة
+Mobile App Item,تطبيق موبايل
+Mobile Apps,تطبيقات الموبايل
+Mobile Apps Manager,مدير تطبيقات الموبايل
+Mobile Apps Settings,إعدادات تطبيقات الموبايل
+Needs,يحتاج
+No apps are switched on. Open Mobile Apps Settings and tick Show on the apps you want.,مفيش تطبيقات مفعّلة. افتح إعدادات تطبيقات الموبايل وفعّل إظهار التطبيقات اللي عايزها.
+Only desk users can open the Mobile Apps page.,صفحة تطبيقات الموبايل لمستخدمي النظام فقط.
+Open Settings,فتح الإعدادات
+"Open the app, type the server address from the first card, and press Connect.",افتح التطبيق، واكتب عنوان الخادم من الكارت الأول، واضغط اتصال.
+"Open the downloaded file. If Android refuses, allow the browser to install unknown apps when it asks.",افتح الملف اللي نزل. لو أندرويد رفض، اسمح للمتصفح بتثبيت التطبيقات غير المعروفة لما يسألك.
+"Open the link or scan the code with the phone camera, and download the file.",افتح الرابط أو امسح الكود بكاميرا الموبايل، ونزّل الملف.
+Opens Page,يفتح صفحة
+Refresh,تحديث
+Sales User,مستخدم مبيعات
+"Sales representatives in the field: customers, orders and collections.",مندوبو المبيعات في الميدان: العملاء والطلبات والتحصيل.
+Salesman,مندوب المبيعات
+Scan with the phone camera,امسح الكود بكاميرا الموبايل
+Server,الخادم
+Server Address,عنوان الخادم
+Show,إظهار
+Table Was Filled,تمت تعبئة الجدول
+The address the .apk files are published at. Leave empty for the LedgerX GitHub releases. Change it when you host the files yourself.,العنوان اللي ملفات الـ apk منشورة عليه. اتركه فاضي لاستخدام إصدارات LedgerX على GitHub. غيّره لما تستضيف الملفات بنفسك.
+"The address the apps connect to, for example https://erp.example.com. Write it once you have a domain. Leave empty to use the address you opened the Mobile Apps page with.",العنوان اللي التطبيقات بتتصل بيه، مثلاً https://erp.example.com. اكتبه لما يبقى عندك دومين. اتركه فاضي لاستخدام العنوان اللي فتحت بيه صفحة تطبيقات الموبايل.
+The download folder is not a valid web address. It must start with http:// or https://.,مجلد التنزيل مش عنوان ويب صحيح. لازم يبدأ بـ http:// أو https://.
+The name of the .apk file in the download folder.,اسم ملف الـ apk الموجود في مجلد التنزيل.
+The page could not be loaded.,تعذّر تحميل الصفحة.
+The server address is not known yet. Write it in Mobile Apps Settings.,عنوان الخادم لسه مش معروف. اكتبه في إعدادات تطبيقات الموبايل.
+The server address is not valid. It must start with http:// or https://.,عنوان الخادم مش صحيح. لازم يبدأ بـ http:// أو https://.
+This address is not secure (http). Use https when you can.,العنوان ده مش آمن (http). استخدم https لو تقدر.
+"This address only works on this computer or the same Wi-Fi. A phone elsewhere cannot reach it. Open this page through your public link, or write the public address in Mobile Apps Settings.",العنوان ده بيشتغل بس على الكمبيوتر ده أو نفس الواي فاي. موبايل في مكان تاني مش هيوصله. افتح الصفحة من رابطك العام، أو اكتب العنوان العام في إعدادات تطبيقات الموبايل.
+"This is a temporary tunnel link. It changes every time the tunnel restarts, so the apps will need the new address each time. A domain fixes this.",ده رابط نفق مؤقت. بيتغيّر كل ما النفق يتعمله إعادة تشغيل، فالتطبيقات هتحتاج العنوان الجديد كل مرة. الدومين بيحل ده.
+This text cannot be turned into a QR code.,مش ممكن تحويل النص ده لكود QR.
+"Type this address in each app the first time you open it, or scan the code.",اكتب العنوان ده في كل تطبيق أول مرة تفتحه، أو امسح الكود.
+What It Is For,الغرض منه
+Who Needs It,لمن
+"iPhones cannot install these files. On an iPhone, open the site in Safari and choose Add to Home Screen.",الآيفون مش بيثبّت الملفات دي. على الآيفون افتح الموقع من سفاري واختار إضافة إلى الشاشة الرئيسية.

@@ -12,6 +12,26 @@
 
 التطبيق غلاف بسيط: شاشة بتسأل عن عنوان الخادم مرة واحدة وتفتكره، وبعدها بتفتح البوابة. كل البيانات والدخول بيتم على الخادم نفسه. التطبيقات التلاتة الأخيرة بتطلب إذن الموقع (GPS) لما الصفحة تحتاجه.
 
+## صفحة "تطبيقات الموبايل" في النظام
+
+المستودع ده فيه كمان تطبيق Frappe (`ledgerx_mobile`) بيضيف أيقونة **تطبيقات الموبايل** على الشاشة الرئيسية. بتفتح صفحة فيها:
+- **عنوان الخادم** (مع زرار نسخ وكود QR)، لأن كل تطبيق بيسأل عليه أول مرة. لو العنوان `localhost` أو رابط نفق مؤقت بيظهر تنبيه.
+- **كارت لكل تطبيق** فيه زرار **تنزيل** وكود QR يتمسح من الموبايل، وخطوات التثبيت تحتهم.
+- **إعدادات تطبيقات الموبايل**: مجلد التنزيل (الافتراضي إصدارات GitHub)، وعنوان الخادم لما يبقى عندك دومين، وإظهار أو إخفاء كل تطبيق.
+
+التركيب (من فولدر الـ bench):
+
+```
+git clone https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile apps/ledgerx_mobile
+uv pip install -e apps/ledgerx_mobile --python env/bin/python
+sed -i -e '$a\' sites/apps.txt && (grep -qx ledgerx_mobile sites/apps.txt || echo ledgerx_mobile >> sites/apps.txt)
+bench --site mysite.localhost install-app ledgerx_mobile
+bench --site mysite.localhost migrate
+bench build --app ledgerx_mobile
+```
+
+الصفحة مفتوحة لكل مستخدمي النظام (مش للعملاء)، وتعديل الإعدادات لدور **Mobile Apps Manager** أو مدير النظام. الصفحة بتدّيك الروابط والأكواد بس، لكن بناء التطبيقات نفسه من GitHub Actions.
+
 ## البناء (على GitHub، مفيش حاجة تتركّب على جهازك)
 1. افتح المستودع على GitHub ← تبويب **Actions** ← **Build Android apps** ← **Run workflow**.
 2. اتركه فاضي لحد ما يبقى عندك دومين. بعد الدومين اكتب `https://your-domain.com` وكده التطبيق بيتقفل عليه.

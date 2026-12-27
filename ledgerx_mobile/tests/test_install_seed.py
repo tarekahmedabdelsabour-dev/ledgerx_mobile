@@ -1,0 +1,52 @@
+import types
+
+import pytest
+
+from ledgerx_mobile.engine.apps import DEFAULT_APPS
+
+
+@pytest.fixture
+def seeded(stub):
+	state = {"seeded": 0, "rows": [], "saved": 0}
+	stub.db = types.SimpleNamespace(get_value=lambda *a: None, get_single_value=lambda dt, f: state["seeded"], commit=lambda: None, rollback=lambda: None)
+
+	class Doc:
+		apps = state["rows"]
+		seeded = 0
+		flags = types.SimpleNamespace()
+
+		def append(self, field, row):
+			state["rows"].append(row)
+
+		def save(self):
+			state["saved"] += 1
+			state["seeded"] = self.seeded
+
+	stub.get_single = lambda dt: Doc()
+	stub.state = state
+	return stub
+
+
+def test_the_table_gets_the_five_apps_once(seeded):
+	install = seeded.load("install")
+	install.ensure_default_apps()
+	assert [r["app_key"] for r in seeded.state["rows"]] == [a["app_key"] for a in DEFAULT_APPS]
+	assert all(r["enabled"] == 1 and r["apk_file"].endswith(".apk") for r in seeded.state["rows"])
+	install.ensure_default_apps()  # the owner's list from now on, even if emptied on purpose
+	assert seeded.state["saved"] == 1
+
+
+def test_the_apps_tile_is_for_desk_users_only(stub):
+	install = stub.load("install")
+	stub.session.user = "web@b.c"
+	assert install.check_app_permission() is False
+	stub.session.user = "a@b.c"
+	assert install.check_app_permission() is True
+	stub.session.user = "Administrator"
+	assert install.check_app_permission() is True
+
+
+def test_a_table_that_already_has_rows_is_kept_and_marked_as_filled(seeded):
+	seeded.state["rows"].append({"app_key": "mine", "enabled": 1})
+	seeded.load("install").ensure_default_apps()
+	assert [r["app_key"] for r in seeded.state["rows"]] == ["mine"] and seeded.state["seeded"] == 1

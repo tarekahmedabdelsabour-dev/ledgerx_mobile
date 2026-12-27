@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "creation": "2026-12-27 12:07:41.405197",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "title",
+  "apk_file",
+  "role_hint",
+  "app_path",
+  "app_key",
+  "audience"
+ ],
+ "fields": [
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Show",
+   "default": "1",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "App",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "apk_file",
+   "fieldtype": "Data",
+   "label": "File Name",
+   "reqd": 1,
+   "in_list_view": 1,
+   "columns": 3,
+   "description": "The name of the .apk file in the download folder."
+  },
+  {
+   "fieldname": "role_hint",
+   "fieldtype": "Data",
+   "label": "Who Needs It",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "app_path",
+   "fieldtype": "Data",
+   "label": "Opens Page",
+   "read_only": 1
+  },
+  {
+   "fieldname": "app_key",
+   "fieldtype": "Data",
+   "label": "Key",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "audience",
+   "fieldtype": "Small Text",
+   "label": "What It Is For"
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-27 12:07:41.405197",
+ "modified_by": "Administrator",
+ "module": "Mobile Apps",
+ "name": "Mobile App Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "istable": 1,
+ "editable_grid": 1
+}

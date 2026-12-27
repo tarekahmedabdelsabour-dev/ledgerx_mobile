@@ -1,0 +1,22 @@
+.lxm { display: flex; flex-direction: column; gap: var(--margin-lg, 16px); padding-bottom: var(--margin-xl, 24px); }
+.lxm-card { background: var(--card-bg, #fff); border: 1px solid var(--border-color, #e2e8f0); border-radius: var(--border-radius-lg, 12px); padding: var(--padding-lg, 16px); }
+.lxm-server { display: flex; gap: var(--margin-lg, 16px); align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+.lxm-server-text { flex: 1 1 320px; min-width: 0; }
+.lxm-label { font-weight: 600; margin-bottom: var(--margin-sm, 8px); }
+.lxm-url { font-family: var(--font-stack-mono, monospace); background: var(--control-bg, #f1f5f9); border-radius: var(--border-radius, 8px); padding: 6px 10px; margin-bottom: var(--margin-sm, 8px); overflow-wrap: anywhere; }
+.lxm-hint { color: var(--text-muted, #64748b); margin: var(--margin-sm, 8px) 0 0; }
+.lxm-notice { margin: var(--margin-md, 12px) 0 0; }
+.lxm-qr svg { display: block; width: 100%; height: auto; }
+.lxm-server > .lxm-qr { width: 160px; flex: 0 0 160px; }
+.lxm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--margin-lg, 16px); }
+.lxm-app { display: flex; gap: var(--margin-md, 12px); justify-content: space-between; align-items: flex-start; }
+.lxm-app-head { flex: 1 1 auto; min-width: 0; }
+.lxm-app-head h5 { margin: 0 0 var(--margin-xs, 4px); }
+.lxm-app-head p { margin: 0 0 var(--margin-sm, 8px); color: var(--text-muted, #64748b); }
+.lxm-app-head .lxm-need { color: var(--text-color, #1e293b); font-size: var(--text-sm, 12px); }
+.lxm-qr-small { width: 112px; flex: 0 0 112px; text-align: center; }
+.lxm-caption { font-size: var(--text-xs, 11px); color: var(--text-muted, #64748b); margin-top: 4px; }
+.lxm-steps ol { margin: 0; padding-inline-start: 1.4em; }
+.lxm-steps li { margin-bottom: 4px; }
+.lxm-empty { text-align: center; color: var(--text-muted, #64748b); }
+@media (max-width: 520px) { .lxm-server > .lxm-qr { width: 140px; flex-basis: 140px; } .lxm-app { flex-direction: column-reverse; } .lxm-qr-small { align-self: center; } }

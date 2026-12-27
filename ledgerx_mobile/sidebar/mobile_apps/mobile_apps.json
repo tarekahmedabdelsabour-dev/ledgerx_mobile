@@ -1,0 +1,59 @@
+{
+ "app": "ledgerx_mobile",
+ "doctype": "Sidebar",
+ "header_icon": "mobile",
+ "items": [
+  {
+   "child": 0,
+   "collapsible": 1,
+   "doctype": "Sidebar Item",
+   "icon": "house",
+   "idx": 1,
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Home",
+   "link_to": "Mobile Apps",
+   "link_type": "Workspace",
+   "parentfield": "items",
+   "parenttype": "Sidebar",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "doctype": "Sidebar Item",
+   "icon": "mobile",
+   "idx": 2,
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Mobile Apps",
+   "link_to": "mobile-app-downloads",
+   "link_type": "Page",
+   "parentfield": "items",
+   "parenttype": "Sidebar",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
+   "child": 0,
+   "collapsible": 1,
+   "doctype": "Sidebar Item",
+   "icon": "settings",
+   "idx": 3,
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Mobile Apps Settings",
+   "link_to": "Mobile Apps Settings",
+   "link_type": "DocType",
+   "parentfield": "items",
+   "parenttype": "Sidebar",
+   "show_arrow": 0,
+   "type": "Link"
+  }
+ ],
+ "module": "Mobile Apps",
+ "name": "Mobile Apps",
+ "standard": 1,
+ "title": "Mobile Apps"
+}
