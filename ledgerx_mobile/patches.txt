@@ -2,3 +2,4 @@
 ledgerx_mobile.patches.create_mobile_modules
 
 [post_model_sync]
+ledgerx_mobile.patches.add_scanner_app

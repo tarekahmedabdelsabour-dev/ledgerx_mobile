@@ -23,6 +23,8 @@ DEFAULT_APPS = [
 	 "apk_file": "LedgerX-Salesman.apk", "app_path": "/salesman", "role_hint": "Sales User"},
 	{"app_key": "fleet", "title": "Fleet Driver", "audience": "Fleet drivers: trips, fuel and vehicle follow-up.",
 	 "apk_file": "LedgerX-Fleet-Driver.apk", "app_path": "/driver", "role_hint": "Fleet Driver"},
+	{"app_key": "scanner", "title": "Barcode Scanner", "audience": "Anyone who counts, receives or looks up stock: scan with the camera, works without internet.",
+	 "apk_file": "LedgerX-Scanner.apk", "app_path": "/scanner", "role_hint": "Scanner User"},
 ]
 
 

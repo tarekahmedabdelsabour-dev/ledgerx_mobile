@@ -13,6 +13,7 @@ PALETTE = {
 	"employee": ((127, 42, 128), (58, 18, 55)),     # purple
 	"salesman": ((196, 150, 60), (118, 80, 22)),    # champagne gold, dark enough for white glyphs
 	"fleet": ((82, 24, 76), (36, 11, 34)),          # deep plum
+	"scanner": ((154, 63, 159), (74, 29, 73)),      # light purple to plum
 }
 
 
@@ -54,7 +55,20 @@ def glyph_fleet(d, ink):
 	d.rectangle([u(232), u(280), u(280), u(410)], fill=WHITE)  # lower spoke
 
 
-GLYPHS = {"employee": glyph_employee, "salesman": glyph_salesman, "fleet": glyph_fleet}
+def glyph_scanner(d, ink):
+	"""Four scan corners around a barcode, with a gold scan line through it."""
+	arm, thick, lo, hi = 70, 26, 96, 416
+	for x, y, sx, sy in ((lo, lo, 1, 1), (hi, lo, -1, 1), (lo, hi, 1, -1), (hi, hi, -1, -1)):
+		d.rounded_rectangle(sorted([u(x), u(x + sx * arm)])[:1] + sorted([u(y), u(y + sy * thick)])[:1] + sorted([u(x), u(x + sx * arm)])[1:] + sorted([u(y), u(y + sy * thick)])[1:], radius=u(10), fill=WHITE)
+		d.rounded_rectangle(sorted([u(x), u(x + sx * thick)])[:1] + sorted([u(y), u(y + sy * arm)])[:1] + sorted([u(x), u(x + sx * thick)])[1:] + sorted([u(y), u(y + sy * arm)])[1:], radius=u(10), fill=WHITE)
+	x = 150
+	for w in (18, 8, 26, 10, 18, 8, 30, 10, 22, 8, 14):      # barcode bars
+		d.rectangle([u(x), u(168), u(x + w), u(344)], fill=WHITE)
+		x += w + 10
+	d.rounded_rectangle([u(112), u(246), u(400), u(266)], radius=u(10), fill=(241, 221, 166, 255))  # gold scan line
+
+
+GLYPHS = {"employee": glyph_employee, "salesman": glyph_salesman, "fleet": glyph_fleet, "scanner": glyph_scanner}
 
 
 def build(name):

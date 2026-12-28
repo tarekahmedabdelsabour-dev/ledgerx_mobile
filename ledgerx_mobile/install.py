@@ -37,6 +37,22 @@ def ensure_default_apps():
 	doc.save()
 
 
+def add_missing_default_app(app_key):
+	"""For a site filled before an app existed: adds that one default app to the owner's list, once.
+	Never touches the other rows, and does nothing when the row is already there."""
+	from ledgerx_mobile.engine.apps import DEFAULT_APPS
+
+	row = next((a for a in DEFAULT_APPS if a["app_key"] == app_key), None)
+	if row is None or not frappe.db.get_single_value("Mobile Apps Settings", "seeded"):
+		return
+	doc = frappe.get_single("Mobile Apps Settings")
+	if any(getattr(r, "app_key", None) == app_key or (isinstance(r, dict) and r.get("app_key") == app_key) for r in doc.apps):
+		return
+	doc.append("apps", dict(row, enabled=1))
+	doc.flags.ignore_permissions = True
+	doc.save()
+
+
 def _run(fn):
 	"""One failing step must never abort install/migrate: log it and continue."""
 	try:

@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        flavor: [customer, driver, employee, salesman, fleet]
+        flavor: [customer, driver, employee, salesman, fleet, scanner]
     env:
       FLAVOR: ${{ matrix.flavor }}
       SERVER_URL: ${{ inputs.server_url }}

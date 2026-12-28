@@ -36,5 +36,12 @@
     "apkName": "LedgerX-Fleet-Driver.apk",
     "icon": "fleet",
     "location": true
+  },
+  "scanner": {
+    "appId": "com.ledgerx.scanner",
+    "appName": "ماسح ليدجر إكس",
+    "path": "/scanner",
+    "apkName": "LedgerX-Scanner.apk",
+    "icon": "scanner"
   }
 }

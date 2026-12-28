@@ -9,8 +9,9 @@
 | بوابة الموظف | `/my-hr` | `LedgerX-Employee.apk` |
 | مندوب المبيعات | `/salesman` | `LedgerX-Salesman.apk` |
 | سائق ليدجر إكس (النقل) | `/driver` | `LedgerX-Fleet-Driver.apk` |
+| ماسح الباركود | `/scanner` | `LedgerX-Scanner.apk` |
 
-التطبيق غلاف بسيط: شاشة بتسأل عن عنوان الخادم مرة واحدة وتفتكره، وبعدها بتفتح البوابة. كل البيانات والدخول بيتم على الخادم نفسه. التطبيقات التلاتة الأخيرة بتطلب إذن الموقع (GPS) لما الصفحة تحتاجه.
+التطبيق غلاف بسيط: شاشة بتسأل عن عنوان الخادم مرة واحدة وتفتكره، وبعدها بتفتح البوابة. كل البيانات والدخول بيتم على الخادم نفسه. الموظف والمبيعات والنقل بيطلبوا إذن الموقع (GPS) لما الصفحة تحتاجه، والماسح بيطلب إذن الكاميرا. الماسح بيفتح نفس صفحة `/scanner` اللي في مديول الماسح على النظام، فأي تعديل فيها بيظهر في الاتنين. والكاميرا في أي متصفح أو تطبيق محتاجة عنوان `https` (رابط النفق أو الدومين)، مش `http` على IP الشبكة.
 
 ## صفحة "تطبيقات الموبايل" في النظام
 
@@ -35,7 +36,7 @@ bench build --app ledgerx_mobile
 ## البناء (على GitHub، مفيش حاجة تتركّب على جهازك)
 1. افتح المستودع على GitHub ← تبويب **Actions** ← **Build Android apps** ← **Run workflow**.
 2. اتركه فاضي لحد ما يبقى عندك دومين. بعد الدومين اكتب `https://your-domain.com` وكده التطبيق بيتقفل عليه.
-3. استنى حوالي 10 دقايق. هيظهر **Release** جديد فيه الملفين.
+3. استنى حوالي 10 دقايق. هيظهر **Release** جديد فيه ملفات التطبيقات الستة.
 
 ## التثبيت من الرابط
 - عميل المغسلة: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Laundry-Customer.apk`
@@ -43,6 +44,7 @@ bench build --app ledgerx_mobile
 - الموظف: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Employee.apk`
 - مندوب المبيعات: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Salesman.apk`
 - سائق النقل: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Fleet-Driver.apk`
+- ماسح الباركود: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Scanner.apk`
 
 على الموبايل: افتح الرابط، نزّل الملف، وافتحه. أول مرة أندرويد بيطلب تسمح للمتصفح بـ "تثبيت تطبيقات من مصادر غير معروفة".
 

@@ -1,8 +1,10 @@
 "A file name may only have letters, digits, dots, dashes and underscores, and must end with .apk.",اسم الملف يقبل حروفاً إنجليزية وأرقاماً ونقاطاً وشرطات فقط، ولازم ينتهي بـ .apk.
 Android phones only,للموبايلات الأندرويد فقط
 Any customer account,أي حساب عميل
+"Anyone who counts, receives or looks up stock: scan with the camera, works without internet.",كل من يجرد أو يستلم أو يبحث عن المخزون: يمسح بالكاميرا ويعمل بدون إنترنت.
 App,التطبيق
 Apps,التطبيقات
+Barcode Scanner,ماسح الباركود
 Copy,نسخ
 Customers who send their clothes and carpets to the laundry: they place and follow orders.,العملاء اللي بيبعتوا هدومهم وسجادهم للمغسلة: بيطلبوا وبيتابعوا طلباتهم.
 Download,تنزيل
@@ -37,6 +39,7 @@ Sales User,مستخدم مبيعات
 "Sales representatives in the field: customers, orders and collections.",مندوبو المبيعات في الميدان: العملاء والطلبات والتحصيل.
 Salesman,مندوب المبيعات
 Scan with the phone camera,امسح الكود بكاميرا الموبايل
+Scanner User,مستخدم الماسح
 Server,الخادم
 Server Address,عنوان الخادم
 Show,إظهار

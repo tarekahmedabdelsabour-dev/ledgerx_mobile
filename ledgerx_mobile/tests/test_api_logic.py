@@ -13,7 +13,7 @@ def test_a_desk_user_gets_the_server_and_one_card_per_enabled_app(stub):
 	stub.settings.apps = _rows()
 	r = stub.load("api").get_apps("https://erp.example.com/desk/mobile-apps")
 	assert r["server"]["url"] == "https://erp.example.com" and r["server"]["qr"].startswith("<svg") and r["server"]["notice"] == ""
-	assert [c["key"] for c in r["apps"]] == ["customer", "driver", "employee", "salesman", "fleet"]
+	assert [c["key"] for c in r["apps"]] == ["customer", "driver", "employee", "salesman", "fleet", "scanner"]
 	assert len(r["steps"]) == 4 and r["can_edit"] is True
 
 
@@ -59,7 +59,7 @@ def test_the_download_folder_setting_is_used_and_hidden_or_broken_rows_are_skipp
 	rows[1]["apk_file"] = "../evil.apk"
 	stub.settings.apps = rows
 	r = stub.load("api").get_apps("https://erp.example.com")
-	assert [c["key"] for c in r["apps"]] == ["employee", "salesman", "fleet"]
+	assert [c["key"] for c in r["apps"]] == ["employee", "salesman", "fleet", "scanner"]
 	assert r["apps"][0]["download_url"] == "https://files.example.com/apks/LedgerX-Employee.apk"
 
 
@@ -71,7 +71,7 @@ def test_a_viewer_without_write_permission_gets_no_settings_button(stub):
 def test_a_huge_address_from_the_browser_is_ignored_not_fatal(stub):
 	stub.settings.apps = _rows()
 	r = stub.load("api").get_apps("https://" + "a" * 600 + ".example.com")
-	assert r["server"]["url"] == "" and len(r["apps"]) == 5
+	assert r["server"]["url"] == "" and len(r["apps"]) == 6
 
 
 def test_the_settings_button_asks_about_the_settings_doctype(stub):

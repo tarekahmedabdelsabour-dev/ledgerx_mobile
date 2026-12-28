@@ -8,10 +8,12 @@ const flavors = JSON.parse(readFileSync(new URL("../flavors.json", import.meta.u
 test("every app has its own id, page, apk name and icon folder", () => {
 	assert.equal(flavors.customer.path, "/laundry");
 	assert.equal(flavors.driver.path, "/laundry-staff");
-	assert.deepEqual(Object.keys(flavors).sort(), ["customer", "driver", "employee", "fleet", "salesman"]);
+	assert.deepEqual(Object.keys(flavors).sort(), ["customer", "driver", "employee", "fleet", "salesman", "scanner"]);
 	assert.equal(flavors.employee.path, "/my-hr");
 	assert.equal(flavors.salesman.path, "/salesman");
 	assert.equal(flavors.fleet.path, "/driver");
+	assert.equal(flavors.scanner.path, "/scanner");
+	assert.equal(flavors.scanner.apkName, "LedgerX-Scanner.apk");
 	for (const field of ["appId", "apkName", "icon", "path"]) {
 		const values = Object.values(flavors).map((f) => f[field]);
 		assert.equal(new Set(values).size, values.length, `${field} must be unique`);
