@@ -1,1 +1,1 @@
-window.APP_CONFIG = {"flavor":"scanner","title":"ماسح ليدجر إكس","path":"/scanner","server":""};
+window.APP_CONFIG = {"flavor":"customer","title":"مغسلة ليدجر إكس","path":"/laundry","server":""};
