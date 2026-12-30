@@ -10,6 +10,8 @@
 | مندوب المبيعات | `/salesman` | `LedgerX-Salesman.apk` |
 | سائق ليدجر إكس (النقل) | `/driver` | `LedgerX-Fleet-Driver.apk` |
 | ماسح الباركود | `/scanner` | `LedgerX-Scanner.apk` |
+| كاشير المطعم | `/restaurant-pos` | `LedgerX-Restaurant.apk` |
+| مطبخ المطعم | `/kitchen-display` | `LedgerX-Kitchen.apk` |
 
 التطبيق غلاف بسيط: شاشة بتسأل عن عنوان الخادم مرة واحدة وتفتكره، وبعدها بتفتح البوابة. كل البيانات والدخول بيتم على الخادم نفسه. الموظف والمبيعات والنقل بيطلبوا إذن الموقع (GPS) لما الصفحة تحتاجه، والماسح بيطلب إذن الكاميرا. الماسح بيفتح نفس صفحة `/scanner` اللي في مديول الماسح على النظام، فأي تعديل فيها بيظهر في الاتنين. والكاميرا في أي متصفح أو تطبيق محتاجة عنوان `https` (رابط النفق أو الدومين)، مش `http` على IP الشبكة.
 
@@ -42,6 +44,8 @@ bench build --app ledgerx_mobile
 - عميل المغسلة: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Laundry-Customer.apk`
 - مندوب المغسلة: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Laundry-Driver.apk`
 - الموظف: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Employee.apk`
+- كاشير المطعم: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Restaurant.apk`
+- مطبخ المطعم: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Kitchen.apk`
 - مندوب المبيعات: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Salesman.apk`
 - سائق النقل: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Fleet-Driver.apk`
 - ماسح الباركود: `https://github.com/tarekahmedabdelsabour-dev/ledgerx_mobile/releases/latest/download/LedgerX-Scanner.apk`

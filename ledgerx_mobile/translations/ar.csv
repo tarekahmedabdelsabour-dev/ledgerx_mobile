@@ -5,6 +5,7 @@ Any customer account,أي حساب عميل
 App,التطبيق
 Apps,التطبيقات
 Barcode Scanner,ماسح الباركود
+"Cashiers and waiters: open tables, take orders, send them to the kitchen and take payment.",الكاشير والجرسونات: فتح الطاولات وتسجيل الطلبات وإرسالها للمطبخ وتحصيل الدفع.
 Copy,نسخ
 Customers who send their clothes and carpets to the laundry: they place and follow orders.,العملاء اللي بيبعتوا هدومهم وسجادهم للمغسلة: بيطلبوا وبيتابعوا طلباتهم.
 Download,تنزيل
@@ -20,6 +21,7 @@ Fleet Driver,سائق النقل
 "If the download says Not Found, no build has been published yet. Run Build Android apps in the Actions tab of the ledgerx_mobile repository on GitHub.",لو التنزيل قال Not Found يبقى لسه ما اتنشرش أي بناء. شغّل Build Android apps من تبويب Actions في مستودع ledgerx_mobile على GitHub.
 Install steps,خطوات التثبيت
 Key,المفتاح
+Kitchen Screen,شاشة المطبخ
 Laundry Customer,عميل المغسلة
 Laundry Driver,مندوب المغسلة
 Mobile App Item,تطبيق موبايل
@@ -35,6 +37,8 @@ Open Settings,فتح الإعدادات
 "Open the link or scan the code with the phone camera, and download the file.",افتح الرابط أو امسح الكود بكاميرا الموبايل، ونزّل الملف.
 Opens Page,يفتح صفحة
 Refresh,تحديث
+Restaurant Cashier,كاشير المطعم
+Restaurant Kitchen,مطبخ المطعم
 Sales User,مستخدم مبيعات
 "Sales representatives in the field: customers, orders and collections.",مندوبو المبيعات في الميدان: العملاء والطلبات والتحصيل.
 Salesman,مندوب المبيعات
@@ -47,6 +51,7 @@ Table Was Filled,تمت تعبئة الجدول
 The address the .apk files are published at. Leave empty for the LedgerX GitHub releases. Change it when you host the files yourself.,العنوان اللي ملفات الـ apk منشورة عليه. اتركه فاضي لاستخدام إصدارات LedgerX على GitHub. غيّره لما تستضيف الملفات بنفسك.
 "The address the apps connect to, for example https://erp.example.com. Write it once you have a domain. Leave empty to use the address you opened the Mobile Apps page with.",العنوان اللي التطبيقات بتتصل بيه، مثلاً https://erp.example.com. اكتبه لما يبقى عندك دومين. اتركه فاضي لاستخدام العنوان اللي فتحت بيه صفحة تطبيقات الموبايل.
 The download folder is not a valid web address. It must start with http:// or https://.,مجلد التنزيل مش عنوان ويب صحيح. لازم يبدأ بـ http:// أو https://.
+"The kitchen: the dishes waiting at each station, from new to served.",المطبخ: الأطباق المنتظرة عند كل محطة، من الجديد حتى التقديم.
 The name of the .apk file in the download folder.,اسم ملف الـ apk الموجود في مجلد التنزيل.
 The page could not be loaded.,تعذّر تحميل الصفحة.
 The server address is not known yet. Write it in Mobile Apps Settings.,عنوان الخادم لسه مش معروف. اكتبه في إعدادات تطبيقات الموبايل.

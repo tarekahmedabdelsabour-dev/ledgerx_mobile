@@ -14,6 +14,8 @@ PALETTE = {
 	"salesman": ((196, 150, 60), (118, 80, 22)),    # champagne gold, dark enough for white glyphs
 	"fleet": ((82, 24, 76), (36, 11, 34)),          # deep plum
 	"scanner": ((154, 63, 159), (74, 29, 73)),      # light purple to plum
+	"restaurant": ((176, 80, 150), (88, 28, 80)),   # magenta to plum
+	"kitchen": ((196, 112, 52), (112, 52, 22)),     # warm bronze: the stove
 }
 
 
@@ -68,7 +70,27 @@ def glyph_scanner(d, ink):
 	d.rounded_rectangle([u(112), u(246), u(400), u(266)], radius=u(10), fill=(241, 221, 166, 255))  # gold scan line
 
 
-GLYPHS = {"employee": glyph_employee, "salesman": glyph_salesman, "fleet": glyph_fleet, "scanner": glyph_scanner}
+def glyph_restaurant(d, ink):
+	"""A serving dome (cloche) on a tray, with a gold knob."""
+	d.pieslice([u(96), u(176), u(416), u(496)], 180, 360, fill=WHITE)             # dome
+	d.rounded_rectangle([u(72), u(336), u(440), u(372)], radius=u(18), fill=WHITE)  # tray
+	d.rounded_rectangle([u(132), u(392), u(380), u(416)], radius=u(12), fill=WHITE)  # plate edge
+	d.rectangle([u(244), u(138), u(268), u(184)], fill=WHITE)                      # stem
+	d.ellipse([u(228), u(96), u(284), u(152)], fill=(241, 221, 166, 255))          # gold knob
+
+
+def glyph_kitchen(d, ink):
+	"""A chef's hat: three puffs on a band, with a gold stripe."""
+	d.ellipse([u(110), u(132), u(262), u(284)], fill=WHITE)
+	d.ellipse([u(250), u(132), u(402), u(284)], fill=WHITE)
+	d.ellipse([u(180), u(86), u(332), u(238)], fill=WHITE)
+	d.rounded_rectangle([u(140), u(214), u(372), u(376)], radius=u(26), fill=WHITE)  # body of the hat
+	d.rounded_rectangle([u(140), u(352), u(372), u(412)], radius=u(20), fill=WHITE)  # band
+	d.rounded_rectangle([u(160), u(376), u(352), u(392)], radius=u(8), fill=(241, 221, 166, 255))  # gold stripe
+
+
+GLYPHS = {"employee": glyph_employee, "salesman": glyph_salesman, "fleet": glyph_fleet, "scanner": glyph_scanner,
+          "restaurant": glyph_restaurant, "kitchen": glyph_kitchen}
 
 
 def build(name):

@@ -1,6 +1,6 @@
 {
  "actions": [],
- "creation": "2026-12-27 12:07:41.405197",
+ "creation": "2026-12-30 11:44:30.740361",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
@@ -65,7 +65,7 @@
   }
  ],
  "links": [],
- "modified": "2026-12-27 12:07:41.405197",
+ "modified": "2026-12-30 11:44:30.740361",
  "modified_by": "Administrator",
  "module": "Mobile Apps",
  "name": "Mobile App Item",

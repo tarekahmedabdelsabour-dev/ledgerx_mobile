@@ -25,6 +25,10 @@ DEFAULT_APPS = [
 	 "apk_file": "LedgerX-Fleet-Driver.apk", "app_path": "/driver", "role_hint": "Fleet Driver"},
 	{"app_key": "scanner", "title": "Barcode Scanner", "audience": "Anyone who counts, receives or looks up stock: scan with the camera, works without internet.",
 	 "apk_file": "LedgerX-Scanner.apk", "app_path": "/scanner", "role_hint": "Scanner User"},
+	{"app_key": "restaurant", "title": "Restaurant Cashier", "audience": "Cashiers and waiters: open tables, take orders, send them to the kitchen and take payment.",
+	 "apk_file": "LedgerX-Restaurant.apk", "app_path": "/restaurant-pos", "role_hint": "Restaurant Cashier"},
+	{"app_key": "kitchen", "title": "Kitchen Screen", "audience": "The kitchen: the dishes waiting at each station, from new to served.",
+	 "apk_file": "LedgerX-Kitchen.apk", "app_path": "/kitchen-display", "role_hint": "Restaurant Kitchen"},
 ]
 
 
